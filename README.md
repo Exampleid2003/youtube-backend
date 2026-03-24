@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Chai aur Code - Backend Project (Complete)
 
 A complete production-ready backend for a YouTube-like video hosting platform, built following the [Chai aur Code](https://www.youtube.com/@chaiaurcode) YouTube series — including all assignments.
@@ -202,3 +203,6 @@ Server will start at: `http://localhost:8000`
 
 ---
 
+=======
+# youtube-backend
+>>>>>>> ead7fc333c9ba792c7e0f8026a6192c100bd8d46
